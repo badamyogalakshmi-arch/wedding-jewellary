@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<section class="formbox"><h1>Quiz Result</h1><h2>You scored {{ score }} / {{ total }}</h2>
+{% if passed %}<p class="success-text">Congratulations! You passed.</p><p>Your 10% discount coupon:</p><div class="coupon">{{ coupon }}</div><p>It has been saved to your dashboard and will be applied at checkout.</p>{% else %}<p>Good try! You need at least 2 correct answers to earn the coupon.</p>{% endif %}
+<a class="btn" href="{{ url_for('dashboard') }}">Go to Dashboard</a></section>{% endblock %}
